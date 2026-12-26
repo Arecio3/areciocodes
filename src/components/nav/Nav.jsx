@@ -5,19 +5,19 @@ import { MdWork } from 'react-icons/md'
 import { BiMessageRounded } from 'react-icons/bi'
 import { FaUserAstronaut } from 'react-icons/fa'
 import { HiCode } from 'react-icons/hi'
-import { GoHeart } from 'react-icons/go'
+import { GoHeartFill } from 'react-icons/go'
 
 const Nav = () => {
   const [activePage, setActivePage] = useState('#');
 
   return (
     <nav>
-      <a href="#" onClick={() => setActivePage('#')} className={activePage === '#' ? 'active' : ''}><AiFillHome /></a>
-      <a href="#about" onClick={() => setActivePage('#about')} className={activePage === '#about' ? 'active' : ''}><FaUserAstronaut /></a>
-      <a href="#portfolio" onClick={() => setActivePage('#portfolio')} className={activePage === '#portfolio' ? 'active' : ''}><GoHeart /></a>
-      <a href="#experience" onClick={() => setActivePage('#experience')} className={activePage === '#experience' ? 'active' : ''}><MdWork /></a>
-      <a href="#services" onClick={() => setActivePage('#services')} className={activePage === '#services' ? 'active' : ''}><HiCode /></a>
-      <a href="#contact" onClick={() => setActivePage('#contact')} className={activePage === '#contact' ? 'active' : ''}><BiMessageRounded/></a>
+      <a href="#" aria-label="Home" onClick={() => setActivePage('#')} className={activePage === '#' ? 'active' : ''}><AiFillHome /></a>
+      <a href="#about" aria-label="About" onClick={() => setActivePage('#about')} className={activePage === '#about' ? 'active' : ''}><FaUserAstronaut /></a>
+      <a href="#portfolio" aria-label="Portfolio" onClick={() => setActivePage('#portfolio')} className={activePage === '#portfolio' ? 'active' : ''}><GoHeartFill /></a>
+      <a href="#experience" aria-label="Experience" onClick={() => setActivePage('#experience')} className={activePage === '#experience' ? 'active' : ''}><MdWork /></a>
+      <a href="#services" aria-label="Services" onClick={() => setActivePage('#services')} className={activePage === '#services' ? 'active' : ''}><HiCode /></a>
+      <a href="#contact" aria-label="Contact" onClick={() => setActivePage('#contact')} className={activePage === '#contact' ? 'active' : ''}><BiMessageRounded/></a>
     </nav>
   )
 }

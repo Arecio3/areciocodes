@@ -1,7 +1,7 @@
 import React from 'react'
 import './header.css'
 import CTA from './CTA'
-import selfie from '../../assets/profeshMe.png'
+import selfie from '../../assets/profeshMe.webp'
 import SocialHandles from './SocialHandles'
 const Header = () => {
 
@@ -16,7 +16,7 @@ const Header = () => {
             <SocialHandles />
 
           <div className="me">
-            <img src={selfie} alt="" />
+            <img src={selfie} alt="Arecio Canton smiling in a dark suit" />
             </div>
             <a href="#contact" className='scroll__down'>Scroll Down</a>
       </div>
