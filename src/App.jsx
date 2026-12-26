@@ -5,7 +5,6 @@ import Footer from './components/footer/Footer';
 import Header from './components/header/Header';
 import Nav from './components/nav/Nav';
 import Portfolio from './components/portfolio/Portfolio';
-import Reviews from './components/reviews/Reviews';
 import Services from './components/services/Services';
 
 function App() {
@@ -17,7 +16,6 @@ function App() {
       <Portfolio />
       <Experience />
       <Services />
-      <Reviews />
       <Contact />
       <Footer />
     </>

@@ -1,0 +1,50 @@
+footer {
+    margin-top: 8rem;
+    /* Bottom space keeps the floating nav off the last line */
+    padding: 3rem 1rem 8rem;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.footer__name {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.footer__links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 2rem;
+    margin: 1.5rem 0;
+}
+
+.footer__links a {
+    color: var(--color-white);
+}
+
+.footer__links a:hover {
+    color: var(--color-primary);
+}
+
+.footer__socials {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer__socials a {
+    display: flex;
+    padding: 0.8rem;
+    font-size: 1.2rem;
+}
+
+footer a:focus-visible {
+    outline: 2px solid var(--color-white);
+    outline-offset: -2px;
+}
+
+footer small {
+    color: var(--color-light);
+}

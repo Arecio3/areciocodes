@@ -105,7 +105,6 @@
     .about__cards {
         display: flex;
         flex-direction: column;
-        margin-top: -25%;
         margin-right: 15px;
         
     }

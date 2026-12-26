@@ -1,0 +1,89 @@
+.contact__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.contact__main {
+    background: var(--color-bg-variant);
+    border-radius: 2rem;
+    padding: 2.5rem;
+}
+
+.contact__main h3 {
+    font-size: 1.5rem;
+}
+
+.contact__main p {
+    color: rgba(255, 255, 255, 0.75);
+    margin: 0.8rem 0 2rem;
+}
+
+.contact__button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    max-width: 100%;
+}
+
+.contact__options {
+    display: grid;
+    gap: 1rem;
+}
+
+.contact__option {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    height: 100%;
+    padding: 1rem 1.5rem;
+    border: 1px solid var(--color-bg-variant);
+    border-radius: 1rem;
+    color: var(--color-white);
+}
+
+.contact__option:hover {
+    background: var(--color-bg-variant);
+}
+
+.contact__option:focus-visible,
+.contact__button:focus-visible {
+    outline: 2px solid var(--color-white);
+    outline-offset: -4px;
+}
+
+.contact__option strong,
+.contact__option small {
+    display: block;
+}
+
+.contact__option strong {
+    font-weight: 500;
+}
+
+.contact__option small {
+    color: var(--color-light);
+}
+
+.contact__icon {
+    color: var(--color-primary);
+    font-size: 1.4rem;
+}
+
+.contact__arrow {
+    color: var(--color-light);
+    margin-left: auto;
+}
+
+@media screen and (max-width: 1024px){
+    .contact__container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 600px){
+    .contact__main {
+        padding: 2rem 1.5rem;
+    }
+}
