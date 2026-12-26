@@ -18,6 +18,7 @@ const Experience = () => {
             <article className="experience__details">
               <a
                 href="https://valuehaulers.com"
+                aria-label="Visit the Value Haulers website"
                 target="_blank"
                 rel="noreferrer noopener"
               >
@@ -31,6 +32,7 @@ const Experience = () => {
             <article className="experience__details">
               <a
                 href="https://hummingbirdlawn.com"
+                aria-label="Visit the Hummingbird Lawn Services website"
                 target="_blank"
                 rel="noreferrer noopener"
               >
@@ -44,6 +46,7 @@ const Experience = () => {
             <article className="experience__details">
               <a
                 href="https://areciocodes.com"
+                aria-label="Visit the ArecioCodes website"
                 target="_blank"
                 rel="noreferrer noopener"
               >
