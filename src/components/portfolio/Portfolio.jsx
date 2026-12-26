@@ -16,7 +16,7 @@ const Portfolio = () => {
       <div className="container portfolio__container">
         <article className='portfolio__item'>
         <div className="portfolio__item-image">
-          <img src={IMG1} alt="" />
+          <img src={IMG1} alt="Hummingbird feeding from a pink flower" loading="lazy" />
         </div>
           <h3>Hummingbird</h3>
           <h6>Landscaping Business</h6>
@@ -27,7 +27,7 @@ const Portfolio = () => {
         </article> 
         <article className='portfolio__item'>
         <div className="portfolio__item-image">
-          <img src={IMG2} alt="" />
+          <img src={IMG2} alt="Aerial view of a busy highway interchange" loading="lazy" />
         </div>
           <h3>Value Haulers</h3>
           <h6>Trucking Business</h6>
@@ -38,7 +38,7 @@ const Portfolio = () => {
         </article> 
         <article className='portfolio__item'>
         <div className="portfolio__item-image">
-          <img src={IMG3} alt="" />
+          <img src={IMG3} alt="Glowing lava flowing over dark rock" loading="lazy" />
         </div>
           <h3>Popnado</h3>
           <h6>US Volcano Tracker</h6>
@@ -49,7 +49,7 @@ const Portfolio = () => {
         </article> 
         <article className='portfolio__item'>
         <div className="portfolio__item-image">
-          <img src={IMG4} alt="" />
+          <img src={IMG4} alt="Phone screen filled with social media app icons" loading="lazy" />
         </div>
           <h3>Halo</h3>
           <h6>Social Media App</h6>
@@ -60,7 +60,7 @@ const Portfolio = () => {
         </article> 
         <article className='portfolio__item'>
         <div className="portfolio__item-image">
-          <img src={IMG5} alt="" />
+          <img src={IMG5} alt="Search page with a single search box" loading="lazy" />
         </div>
           <h3>Searchy</h3>
           <h6>Search Engine</h6>
@@ -71,7 +71,7 @@ const Portfolio = () => {
         </article> 
         <article className='portfolio__item'>
         <div className="portfolio__item-image">
-          <img src={IMG6} alt="" />
+          <img src={IMG6} alt="Illustration of people editing a document on a giant laptop" loading="lazy" />
         </div>
           <h3>Documaker</h3>
           <h6>Document Editor</h6>
