@@ -10,4 +10,9 @@ Requires Node 22.12 or newer.
 | `npm run dev` | Starts a local copy at http://localhost:3000 |
 | `npm run build` | Builds the site into the `build` folder |
 | `npm run preview` | Serves the built site locally |
-| `npm test` | Checks that images have alt text and links have names |
+| `npm test` | Checks the search, image alt text and link names |
+
+## Changing what the site shows
+
+Projects, skills, services and links all live in `src/data.js`. Each entry can have
+`keywords`, which are extra words that find it in the search without being shown.
