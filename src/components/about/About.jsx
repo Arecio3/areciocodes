@@ -35,7 +35,12 @@ const About = () => {
               <small>13 Projects Completed</small>
             </article>
           </div>
-          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Totam consectetur odit deleniti natus possimus, blanditiis vel fuga officia voluptatum sequi porro ut reiciendis est dignissimos deserunt expedita, magnam amet perspiciatis.</p>
+          <p>
+            I'm a full stack developer and software engineer. I've built websites for
+            Value Haulers, a nationwide trucking business, and Hummingbird Lawn Services,
+            a local landscaping business. I work with React, Next.js, Node.js and Python,
+            with MongoDB and SQL for data.
+          </p>
           <a href="#contact" className="btn btn-primary">Contact</a>
         </div>
       </div>

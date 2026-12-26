@@ -5,7 +5,7 @@ const CTA = () => {
   return (
     <div className='cta'>
         <a href={resume} download target="_blank" rel="noreferrer noopener" className='btn'>Download Resume</a>
-        <a href="#contact" target="_blank" rel="noreferrer noopener" className='btn btn-primary'>Let's Talk</a>
+        <a href="#contact" className='btn btn-primary'>Let's Talk</a>
     </div>
   )
 }
